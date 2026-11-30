@@ -196,7 +196,7 @@ const dashboardData = {
     }
   ],
   issues: [
-    { title: "接道・建築基準法43条・用途の確認", note: "分筆後の敷地と水路・道路の関係、用途変更の要否、建ぺい率を建築士と行政に確認する。" },
+    { title: "接道・都市計画法43条・用途の確認", note: "分筆後の敷地と水路・道路の関係、用途変更の要否、建ぺい率を建築士と行政に確認する。" },
     { title: "階段安全・シロアリ・水道不通", note: "踏み板の損傷、手すり設置後の幅、床下のシロアリ被害、出水しない蛇口・配管を調査する。" },
     { title: "トイレ1か所案・雨天時作業スペース", note: "トイレ1か所で指定基準・利用者ニーズを満たすか、雨天の屋内作業と避難動線を確認する。" },
     {
@@ -365,6 +365,25 @@ dashboardData.status[1].nextStep="事前相談3書類提出、建築・消防協
 dashboardData.schedule.unshift({month:"11月",day:"30",title:"建築士現地協議（実施済）",note:"梁交換推奨、天井確認、トイレ再見積・消防協議・仕上げ範囲確認"},{month:"12月",day:"03",title:"屋外障害物撤去予定",note:"排水勾配確保を優先。安全措置を確認。"},{month:"12月",day:"7〜10",title:"梁交換発注回答",note:"12月中施工希望、日程未確定。"});
 dashboardData.issues.unshift({title:"梁交換・構造安全（最優先）",note:"435,800円。既存筋交いを有効にするため交換推奨。周辺内装は交換まで保留。"},{title:"トイレ・内装・消防",note:"1基/2基/給排水先行を比較。階段・クロス仕上げ条件、誘導灯・非常用照明を確認。建築検査と福祉指定要件は区別する。"});
 dashboardData.nextActions.unshift({title:"【最優先】梁交換の発注判断",note:"外壁側から交換。足場設置時に雨漏りも確認。",owner:"法人・建築士",deadline:"12月7〜10日頃"},{title:"屋外障害物撤去",note:"安全を確保し排水経路を優先",owner:"法人",deadline:"12月3日"},{title:"トイレ再見積・消防・仕上げ条件確認",note:"給排水先行案を含め比較。誘導灯・非常用照明を手配。",owner:"建築士・法人",deadline:"早急"},{title:"資金計画修正",note:"主要3工事約209万円。融資未決定、重複・追加費用確認。",owner:"法人",deadline:"早急"});
+
+
+// 11/30 建築士工程表（予定、完了未確認）
+dashboardData.schedule = [
+{month:"11月",day:"末",title:"測量・分筆",note:"工程表上の予定。完了未確認。"},
+{month:"11月",day:"30",title:"建築士現地協議",note:"実施済。梁交換推奨、天井確認。"},
+{month:"12月",day:"03",title:"屋外障害物撤去",note:"予定。"},
+{month:"12月",day:"7〜10",title:"梁交換発注回答",note:"12月中施工希望。"},
+{month:"1月",day:"20",title:"施設証明関係書類準備",note:"申請書の鑑、事業計画書、公図、位置図・配置図・平面図、参考資料。"},
+{month:"1月",day:"31",title:"都市計画法43条申請・建物完成",note:"分筆完了、水路占用、消防協議・計画決定、建物整備・消防設備・トイレ増設が先行。"},
+{month:"2月",day:"01",title:"消防検査受付",note:"工程表上の予定。"},
+{month:"2月",day:"15",title:"43条許可・福祉事前協議書・消防現場検査",note:"予定。"},
+{month:"2月",day:"末",title:"協議決裁・消防適合通知",note:"建築・消防書類が2月末を超える恐れがあれば福祉課へ報告。"},
+{month:"3月",day:"1〜10",title:"浄化槽設置",note:"工程表上の予定。"},
+{month:"4月",day:"01",title:"開所目標",note:"指定・設備・安全等の要件充足が前提。"}];
+dashboardData.status[1].deadline="1/20施設証明書類、1/31都市計画法43条申請";
+dashboardData.status[1].nextStep="施設証明関係書類準備、分筆・水路占用・消防協議。2/15福祉事前協議書、2月末決裁目標。";
+dashboardData.nextActions.unshift({title:"【1/20期限】施設証明関係書類",note:"申請書の鑑、事業計画書、公図（写し可）、位置図・配置図・平面図、参考資料。法人自前整備の確認も必要。",owner:"法人・建築士",deadline:"2027年1月20日"},{title:"【1/31期限】建物完成・都市計画法43条申請",note:"分筆、水路占用、消防協議、建物整備、消防設備工事、トイレ増設。増設の最終仕様は確認。",owner:"法人・建築士・測量担当",deadline:"2027年1月31日"});
+dashboardData.issues.unshift({title:"2月末の建築・消防書類提出期限",note:"超過の恐れがある場合は福祉課へ提出時期を報告。許可・決裁・適合通知は予定であり未取得。"});
 
 document.getElementById("openDate").textContent = dashboardData.openDate;
 document.getElementById("overallProgress").textContent = dashboardData.overallProgress + "%";
