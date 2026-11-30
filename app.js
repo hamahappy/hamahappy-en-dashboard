@@ -349,6 +349,23 @@ const dashboardData = {
   ]
 };
 
+
+// 2026-11-30 現地協議反映
+dashboardData.candidateCapacity = 20;
+dashboardData.properties[0].state = "11/30現地協議済・梁交換判断待ち";
+dashboardData.properties[0].detail += " 11/30：天井施工は建築士確認済。シロアリ被害梁は追加補強ではなく交換を推奨。外壁側施工、12月中希望。分筆・43条・消防適合は引き続き未確定。";
+dashboardData.financeSummary[0].value = "約150万円（口頭概算・内訳確認待ち）";
+dashboardData.financeSummary.splice(4,1,{label:"梁交換",value:"435,800円（税込・足場・外壁復旧含む）"},{label:"トイレ給排水",value:"約15万円（2基分口頭概算・再見積待ち）"},{label:"主要3工事",value:"2,085,800円（重複・別途費用確認前）",strong:true});
+dashboardData.status[0].state="梁交換判断待ち";
+dashboardData.status[0].detail=dashboardData.properties[0].detail;
+dashboardData.status[0].deadline="12月7〜10日頃（梁発注回答）";
+dashboardData.status[0].nextStep="梁交換発注判断、分筆・43条・排水・消防協議";
+dashboardData.status[1].deadline="12月前半（事前相談資料提出目標）";
+dashboardData.status[1].nextStep="事前相談3書類提出、建築・消防協議と仕上げ条件確認";
+dashboardData.schedule.unshift({month:"11月",day:"30",title:"建築士現地協議（実施済）",note:"梁交換推奨、天井確認、トイレ再見積・消防協議・仕上げ範囲確認"},{month:"12月",day:"03",title:"屋外障害物撤去予定",note:"排水勾配確保を優先。安全措置を確認。"},{month:"12月",day:"7〜10",title:"梁交換発注回答",note:"12月中施工希望、日程未確定。"});
+dashboardData.issues.unshift({title:"梁交換・構造安全（最優先）",note:"435,800円。既存筋交いを有効にするため交換推奨。周辺内装は交換まで保留。"},{title:"トイレ・内装・消防",note:"1基/2基/給排水先行を比較。階段・クロス仕上げ条件、誘導灯・非常用照明を確認。建築検査と福祉指定要件は区別する。"});
+dashboardData.nextActions.unshift({title:"【最優先】梁交換の発注判断",note:"外壁側から交換。足場設置時に雨漏りも確認。",owner:"法人・建築士",deadline:"12月7〜10日頃"},{title:"屋外障害物撤去",note:"安全を確保し排水経路を優先",owner:"法人",deadline:"12月3日"},{title:"トイレ再見積・消防・仕上げ条件確認",note:"給排水先行案を含め比較。誘導灯・非常用照明を手配。",owner:"建築士・法人",deadline:"早急"},{title:"資金計画修正",note:"主要3工事約209万円。融資未決定、重複・追加費用確認。",owner:"法人",deadline:"早急"});
+
 document.getElementById("openDate").textContent = dashboardData.openDate;
 document.getElementById("overallProgress").textContent = dashboardData.overallProgress + "%";
 document.getElementById("overallProgressBar").style.width = dashboardData.overallProgress + "%";
