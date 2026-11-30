@@ -385,6 +385,22 @@ dashboardData.status[1].nextStep="施設証明関係書類準備、分筆・水�
 dashboardData.nextActions.unshift({title:"【1/20期限】施設証明関係書類",note:"申請書の鑑、事業計画書、公図（写し可）、位置図・配置図・平面図、参考資料。法人自前整備の確認も必要。",owner:"法人・建築士",deadline:"2027年1月20日"},{title:"【1/31期限】建物完成・都市計画法43条申請",note:"分筆、水路占用、消防協議、建物整備、消防設備工事、トイレ増設。増設の最終仕様は確認。",owner:"法人・建築士・測量担当",deadline:"2027年1月31日"});
 dashboardData.issues.unshift({title:"2月末の建築・消防書類提出期限",note:"超過の恐れがある場合は福祉課へ提出時期を報告。許可・決裁・適合通知は予定であり未取得。"});
 
+
+// 11/30 法人方針：前倒し目標と基準工程を区別
+dashboardData.schedule = [
+{month:"12月",day:"03",title:"屋外障害物撤去",note:"予定。"},
+{month:"12月",day:"7〜10",title:"梁交換発注回答",note:"12月中施工希望。"},
+{month:"12月",day:"中",title:"分筆完了・施設証明関係書類準備",note:"前倒し目標。施設証明の基準期限は1/20。水路占用等も確認。"},
+{month:"12月",day:"30",title:"都市計画法43条申請（条件付き前倒し目標）",note:"年内分筆完了・必要書類準備が条件。年末閉庁のため実際の受付可能日を確認。基準1/31。"},
+{month:"1月",day:"中旬",title:"建物完成・消防現場検査（前倒し目標）",note:"建物・消防設備完成次第、検査を受ける。基準は建物1/31完成、2/1受付、2/15検査。"},
+{month:"2月",day:"15",title:"43条許可・福祉事前協議書（基準日程）",note:"許可取得次第、前倒しを目指す。"},
+{month:"2月",day:"末",title:"協議決裁・消防適合通知（基準日程）",note:"建築・消防書類提出が遅れる恐れがあれば福祉課へ報告。"},
+{month:"3月",day:"1〜10",title:"浄化槽設置（基準日程）",note:"決裁後に日程調整。"},
+{month:"4月",day:"01",title:"開所目標",note:"指定・設備・安全要件の充足が前提。"}];
+dashboardData.status[1].deadline="条件付き12/30申請目標（受付日要確認）、消防検査1月中旬目標";
+dashboardData.status[1].nextStep="年内分筆・施設証明書類・水路占用を進め、年末受付日と消防検査日程を確認。";
+dashboardData.nextActions.unshift({title:"【前倒し】年内分筆・都市計画法43条申請",note:"12/30目標。閉庁日・受付期限、施設証明、水路占用等の準備を確認。基準1/31。",owner:"法人・建築士・測量担当",deadline:"12月中"},{title:"【前倒し】建物完成次第消防検査",note:"1月中旬を目指す。建物・消防設備完成と検査予約が条件。基準2/15。",owner:"法人・建築士",deadline:"1月中旬"});
+
 document.getElementById("openDate").textContent = dashboardData.openDate;
 document.getElementById("overallProgress").textContent = dashboardData.overallProgress + "%";
 document.getElementById("overallProgressBar").style.width = dashboardData.overallProgress + "%";
